@@ -10,7 +10,7 @@ if "@gmail.com" not in destinatario:
     print("Email parece estar errado:", destinatario)
 
 for i in range(5): 
-    msg = MIMEText("Olá senhor Ronaldo.")
+    msg = MIMEText("Olá senhor Eduardo. Preciso que me responda no whatsapp.")
     msg["Subject"] = f"Mensagem #{i+1}"
     msg["From"] = remetente
     msg["To"] = destinatario
